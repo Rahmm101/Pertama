@@ -1,6 +1,4 @@
-# Pertama
-
-# 🚬 "Pelajaran Hidup Tidak Ada di Dalam Buku Teks" 🏍️
+# "Pelajaran Hidup Tidak Ada di Dalam Buku Teks" 🏍️
 
 > *"Kamu pikir dengan lulus dari universitas bagus dan masuk ke perusahaan besar hidupmu bakal aman? Jangan bercanda. Dunia nyata tidak selembut ruang kelasmu yang ber-AC."*
 
